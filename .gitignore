@@ -1,0 +1,9 @@
+node_modules/
+server/output/
+server/llm-config.json
+.env
+ffmpeg/
+*.zip
+.idea/
+frontend/build/
+server/test_fix_key

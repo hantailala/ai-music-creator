@@ -1,0 +1,14 @@
+{
+  "name": "ai-music-creator",
+  "version": "1.0.0",
+  "description": "AI Music Creation Tool - 全栈AI音乐创作工具",
+  "scripts": {
+    "install:all": "cd server && npm install && cd ../frontend && npm install",
+    "dev": "concurrently \"cd server && npm run dev\" \"cd frontend && npm start\"",
+    "start": "cd server && npm start",
+    "build": "cd frontend && npm run build"
+  },
+  "devDependencies": {
+    "concurrently": "^8.2.2"
+  }
+}
